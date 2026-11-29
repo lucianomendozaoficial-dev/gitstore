@@ -1,0 +1,11 @@
+{
+  "name": "gitstore",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dashboard estático para publicar carpetas web en GitHub Pages con la API de GitHub.",
+  "type": "module",
+  "scripts": {
+    "dev": "node serve.mjs",
+    "start": "node serve.mjs"
+  }
+}
